@@ -157,14 +157,9 @@ biomedical-imaging-portfolio/
 └── results/     # Selected quantitative results from the coursework
 ```
 
-## Running the demos
-
-Open any script in `matlab/` and run it in MATLAB. The ultrasound script uses Signal Processing Toolbox; the CT script uses Image Processing Toolbox. The other examples use base MATLAB functions.
-
-The scripts are new, AI-assisted portfolio companion examples based on the concepts studied in the course. They are not the original homework submissions, and were not run in MATLAB during repository preparation. Their outputs are illustrative and need not match the reported coursework measurements. Synthetic previews of the [MRI demo](media/mri-synthetic.png) and [X-ray demo](media/xray-synthetic.png) are also included.
 
 ## Acknowledgments
 
 Course: Introduction to Biomedical Imaging, Department of Electrical Engineering, National Tsing Hua University. Course templates and simulation resources were provided by Prof. Meng-Lin Li.
 
-This repository is an educational portfolio, not a clinical tool. Selected coursework figures and animations are derived from course-provided materials and simulations. Full assignment documents, instructor templates, raw MRI data and student identifiers are not included. Review course sharing rules, MRI data provenance, and permission to redistribute the externally sourced X-ray reference illustrations before making the repository public.
+This repository is an educational portfolio, not a clinical tool. Selected coursework figures and animations are derived from course-provided materials and simulations. Full assignment documents, instructor templates, raw MRI data and student identifiers are not included.

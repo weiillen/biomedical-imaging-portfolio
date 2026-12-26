@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36871352/README.md)
-# biomedical-imaging-portfolio# Biomedical Imaging — MATLAB Simulations and Image Reconstruction
+# Biomedical Imaging — MATLAB Simulations and Image Reconstruction
 
 A collection of selected work from **Introduction to Biomedical Imaging (EE441000)** at National Tsing Hua University, Fall 2026.
 

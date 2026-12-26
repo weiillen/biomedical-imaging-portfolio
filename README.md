@@ -11,11 +11,11 @@ I explored how medical images are formed from measured signals, how reconstructi
 | ![Successive ultrasound array contributions](media/ultrasound-beamforming.gif) | ![CT reconstruction as projections accumulate](media/ct-filtered-backprojection.gif) |
 | [Original MP4](media/ultrasound-beamforming.mp4) | [Original MP4](media/ct-filtered-backprojection.mp4) |
 
-| MRI: k-space reconstruction (synthetic demo) | X-ray: dual-energy imaging (synthetic demo) |
+| MRI: k-space reconstruction | X-ray: dual-energy imaging |
 | :---: | :---: |
-| ![Synthetic MRI illustrating DC offset and foldover](media/mri-synthetic.png) | ![Synthetic dual-energy material decomposition](media/xray-synthetic.png) |
+| ![Sagittal MRI reconstructed after DC offset removal](media/mri-reconstructed.jpg) | ![Clinical example of dual-energy material separation](media/xray-material-separation.jpg) |
 
-The ultrasound and CT animations are selected results from my coursework. The MRI and X-ray illustrations are new synthetic portfolio examples, not original experimental results.
+The ultrasound, MRI and CT visuals are results from my coursework. The X-ray images are reference examples studied in my report, not radiographs I acquired.
 
 ## Projects
 
@@ -80,9 +80,21 @@ The measured mean-to-standard-deviation ratios in the background were **1.925** 
 
 Reconstructed images from 256 × 256 complex k-space data using a 2D inverse Fourier transform. Studied receiver DC offset, phase-encoding undersampling, missing frequency components, interference artifacts, and half-Fourier imaging.
 
-![Synthetic example of k-space DC offset, correction, and undersampling](media/mri-synthetic.png)
+| Before DC offset correction | After DC offset correction | Undersampling (foldover) |
+| :---: | :---: | :---: |
+| ![Central bright artifact](media/mri-dc-offset.png) | ![Reconstructed sagittal MRI](media/mri-reconstructed.jpg) | ![Foldover when sampling interval doubles](media/mri-undersampling.jpg) |
 
-In the original coursework, a constant receiver offset produced a bright central image artifact; removing the offset substantially improved image visibility. The example above uses a synthetic phantom rather than the course-provided MRI data. 
+A constant receiver offset produced a bright central artifact. Removing this offset recovered the sagittal MRI image. Retaining every other k-space sample reduced the field of view and created foldover.
+
+| Missing high-frequency lines | Missing central low-frequency lines |
+| :---: | :---: |
+| ![MRI after removing high-frequency phase-encoding lines](media/mri-missing-high-frequency.jpg) | ![MRI after removing central phase-encoding lines](media/mri-missing-low-frequency.jpg) |
+
+| Simulated electromagnetic interference | Half-Fourier reconstruction |
+| :---: | :---: |
+| ![Reconstruction with interference stripes](media/mri-emi.jpg) | ![Half-Fourier MRI using 255 by 255 matrix](media/mri-half-fourier.jpg) |
+
+These are original reconstruction results from the course-provided k-space data; raw data are not included.
 
 **What I learned:** The spacing and extent of k-space sampling determine field of view and spatial detail. Missing samples and errors in the acquired signal can become structured image artifacts.
 
@@ -94,9 +106,15 @@ $$I = I_0 e^{-\mu d}$$
 
 Compared vessel contrast at 15 and 40 keV in an idealized attenuation problem and studied how contrast agents and energy-dependent attenuation can improve material discrimination. Also reviewed the distinction between exposure, absorbed dose, and effective dose.
 
-![Synthetic two-energy transmission and basis material images](media/xray-synthetic.png)
+![Low- and high-energy chest radiographs](media/xray-dual-energy-input.jpg)
 
-The synthetic example illustrates material decomposition from two attenuation measurements using assumed coefficients; it is not a clinical simulation.
+| Soft-tissue image (bone removed) | Bone-only image (soft tissue removed) |
+| :---: | :---: |
+| ![Dual-energy weighted subtraction to remove bone](media/xray-soft-tissue.jpg) | ![Dual-energy weighted subtraction to remove soft tissue](media/xray-bone-only.jpg) |
+
+![Conventional, soft-tissue, and bone images from a flat-panel detector](media/xray-material-separation.jpg)
+
+The X-ray figures above are reference illustrations included in my coursework report, sourced from [SUNY Upstate Medical University — Dual Energy Radiography Acquisition and Processing](https://www.upstate.edu/radiology/education/rsna/radiography/dual.php). They demonstrate material decomposition using weighted subtraction. I analyzed the underlying physics and did not acquire these radiographs.
 
 **What I learned:** Contrast depends on differences in attenuation, not simply on brightness. Dual-energy measurements can help separate materials with different energy dependence.
 
@@ -143,10 +161,10 @@ biomedical-imaging-portfolio/
 
 Open any script in `matlab/` and run it in MATLAB. The ultrasound script uses Signal Processing Toolbox; the CT script uses Image Processing Toolbox. The other examples use base MATLAB functions.
 
-The scripts are new, AI-assisted portfolio companion examples based on the concepts studied in the course. They are not the original homework submissions, and were not run in MATLAB during repository preparation. Their outputs are illustrative and need not match the reported coursework measurements.
+The scripts are new, AI-assisted portfolio companion examples based on the concepts studied in the course. They are not the original homework submissions, and were not run in MATLAB during repository preparation. Their outputs are illustrative and need not match the reported coursework measurements. Synthetic previews of the [MRI demo](media/mri-synthetic.png) and [X-ray demo](media/xray-synthetic.png) are also included.
 
 ## Acknowledgments
 
 Course: Introduction to Biomedical Imaging, Department of Electrical Engineering, National Tsing Hua University. Course templates and simulation resources were provided by Prof. Meng-Lin Li.
 
-This repository is an educational portfolio, not a clinical tool. Selected coursework figures and animations are derived from course-provided materials and simulations. Full assignment documents, instructor templates, raw MRI data and student identifiers are not included. Review course sharing rules and rights to derived results before making the repository public.
+This repository is an educational portfolio, not a clinical tool. Selected coursework figures and animations are derived from course-provided materials and simulations. Full assignment documents, instructor templates, raw MRI data and student identifiers are not included. Review course sharing rules, MRI data provenance, and permission to redistribute the externally sourced X-ray reference illustrations before making the repository public.

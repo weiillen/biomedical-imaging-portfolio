@@ -1,0 +1,4 @@
+depth_mm,lateral_minus6dB_mm,lateral_minus20dB_mm,axial_minus6dB_mm,axial_minus20dB_mm
+25,0.4597,1.3890,0.1778,0.3239
+35,0.6444,1.9299,0.1768,0.3234
+45,0.8299,2.4470,0.1772,0.3244

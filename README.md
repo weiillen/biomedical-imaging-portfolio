@@ -1,6 +1,6 @@
 # Biomedical Imaging — MATLAB Simulations and Image Reconstruction
 
-A collection of selected work from **Introduction to Biomedical Imaging (EE441000)** at National Tsing Hua University, Fall 2026.
+A collection of selected work from **Introduction to Biomedical Imaging (EE441000)** at National Tsing Hua University
 
 I explored how medical images are formed from measured signals, how reconstruction algorithms recover spatial information, and how imaging parameters affect resolution, contrast, noise, and artifacts. The projects cover ultrasound, MRI, X-ray and computed tomography (CT), supported by Fourier analysis and MATLAB simulations.
 
